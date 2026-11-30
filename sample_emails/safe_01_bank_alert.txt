@@ -1,0 +1,18 @@
+From: alerts@sbibank.com
+To: customer@example.com
+Subject: Transaction Alert - SBI Account
+
+Dear Customer,
+
+This is to inform you that a transaction of Rs.2,500 has been debited from your SBI account ending 4521 on 23 Nov 2024 at 10:34 AM.
+
+Merchant: Big Bazaar, Bangalore
+Transaction ID: TXN987654321123
+
+If this transaction was not authorised by you, please call our 24x7 helpline at 1800-11-2211 immediately.
+
+For security tips, visit: https://www.sbi.co.in/web/personal-banking/security-tips
+
+Thank you for banking with SBI.
+SBI Customer Service
+This is an auto-generated message. Please do not reply to this email.

@@ -1,0 +1,21 @@
+From: otp@icicibank.com
+To: rajesh.kumar@example.com
+Subject: OTP for ICICI Bank Net Banking Transaction
+
+Your OTP for ICICI Bank Net Banking transaction is 847291.
+
+This OTP is valid for 10 minutes only.
+
+DO NOT share this OTP with anyone, including ICICI Bank officials. ICICI Bank will NEVER ask for your OTP.
+
+Transaction: Fund Transfer of Rs. 5,000 to Account ending 3421
+Initiated from: Net Banking
+
+If you did not initiate this transaction, please call us immediately at:
+1800-1080 (Toll Free) | Available 24x7
+
+Please do not reply to this email.
+
+ICICI Bank Limited
+CIN: L65190GJ1994PLC021012
+Registered Office: ICICI Bank Tower, Near Chakli Circle, Old Padra Road, Vadodara 390 007

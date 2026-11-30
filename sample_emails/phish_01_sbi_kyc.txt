@@ -1,0 +1,29 @@
+From: security-alert@sbi-kyc-update.top
+To: customer@example.com
+Subject: URGENT: Your SBI Account Will Be Suspended - Action Required Within 24 Hours
+
+Dear SBI Customer,
+
+Your SBI account has been SUSPENDED due to incomplete KYC verification.
+
+As per RBI mandate, all bank customers must complete their KYC immediately to avoid permanent account closure.
+
+CLICK HERE TO COMPLETE KYC NOW:
+http://sbi-kyc-update.top/kyc-verify?ref=SBI84921&customer=urgent
+
+What you need to provide:
+- Full Name as per Aadhaar
+- 12-digit Aadhaar Number
+- OTP sent to your registered mobile
+- Net Banking username and password
+- Debit card number and ATM PIN
+
+WARNING: If KYC is not completed within 24 hours, your account will be permanently BLOCKED and all funds will be frozen.
+
+Do not delay. Act now.
+
+Regards,
+SBI KYC Verification Team
+State Bank of India
+
+NOTE: Reply to this email with your credentials if the link does not work.

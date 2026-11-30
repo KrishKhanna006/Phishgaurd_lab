@@ -1,0 +1,30 @@
+From: refund-dept@income-tax-refund.xyz
+To: taxpayer@example.com
+Subject: Income Tax Refund of Rs. 23,760 Pending - Update Bank Details Now
+
+Dear Taxpayer,
+
+This is to inform you that your Income Tax Refund of Rs. 23,760 for the Assessment Year 2024-25 is pending disbursement.
+
+PAN: ABCDE1234F
+Refund Amount: Rs. 23,760
+Assessment Year: 2024-25
+
+Your bank account details on file are OUTDATED. To receive your refund, please update your bank details IMMEDIATELY.
+
+UPDATE BANK DETAILS NOW:
+http://income-tax-refund.xyz/it-refund?pan=ABCDE1234F&refund=23760
+
+You will need:
+- PAN Card Number
+- Aadhaar-linked mobile OTP
+- New bank account number and IFSC code
+- Net banking username and password for verification
+
+WARNING: This refund link EXPIRES in 24 hours. After expiry, the refund amount will be forfeited.
+
+Do not delay. Respond immediately.
+
+Income Tax Department
+Government of India
+(This is not the official Income Tax Department website)

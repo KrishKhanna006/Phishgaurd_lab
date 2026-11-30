@@ -1,0 +1,28 @@
+From: noreply@zoom.us
+To: team@example.com
+Subject: Meeting Invite: Weekly Sprint Review - 25 Nov 2024 at 10:00 AM
+
+Hi Team,
+
+You are invited to the Weekly Sprint Review meeting.
+
+Date: Monday, 25 November 2024
+Time: 10:00 AM - 11:00 AM IST
+Location: Zoom (Online)
+
+Join Zoom Meeting: https://zoom.us/j/82345678901
+Meeting ID: 823 4567 8901
+Passcode: sprint24
+
+Agenda:
+1. Sprint 15 progress and demo
+2. Blockers and dependencies
+3. Sprint 16 planning kickoff
+4. AOB
+
+Please come prepared with your task updates.
+
+Best regards,
+Rohit Kumar
+Scrum Master
+Tech Mahindra

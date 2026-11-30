@@ -1,0 +1,30 @@
+From: rewards@google-reward.xyz
+To: lucky.winner@example.com
+Subject: CONGRATULATIONS! You Have Won Rs. 5,00,000 - Claim Now!
+
+Dear Lucky Winner,
+
+CONGRATULATIONS! You have been selected as the LUCKY WINNER of the Google India Diwali Lucky Draw 2024!
+
+Prize Amount: Rs. 5,00,000 (Five Lakh Rupees)
+Winner ID: GGL-DW-2024-847291
+
+You are selected from millions of participants. This is a limited time offer.
+
+CLAIM YOUR PRIZE IMMEDIATELY:
+http://google-reward.xyz/claim?winner=847291&amount=500000
+
+To process your reward, you will need to:
+1. Click the link above
+2. Enter your full name and mobile number
+3. Provide your bank account details for direct transfer
+4. Pay a processing fee of Rs. 299 (refundable)
+
+THIS OFFER EXPIRES TODAY. Act now!
+
+If you do not claim within 24 hours, the prize will be transferred to the next winner.
+
+Congratulations once again!
+
+Google India Rewards Team
+(Note: This is not affiliated with Google LLC)

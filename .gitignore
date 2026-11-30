@@ -1,0 +1,26 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pytest_cache/
+
+# Databases & Cache
+data/*.db
+data/phishguard.db
+
+# Model binaries (keep best_model.joblib for cloud deployment)
+# *.joblib
+
+# OS Metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Streamlit Local Config / Cache
+.streamlit/secrets.toml

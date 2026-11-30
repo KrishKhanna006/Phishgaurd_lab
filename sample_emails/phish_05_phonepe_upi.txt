@@ -1,0 +1,29 @@
+From: upi-verify@upi-verify-now.click
+To: phonepe.user@example.com
+Subject: ALERT: Unauthorised Transaction Detected on Your PhonePe Account
+
+Dear PhonePe User,
+
+We have detected an UNAUTHORISED transaction of Rs. 9,999 from your PhonePe account.
+
+Transaction Details:
+Amount: Rs. 9,999
+Recipient: Unknown Merchant
+Time: 22 Nov 2024, 11:45 PM
+Transaction ID: PPE9872348120
+
+If you did NOT authorise this transaction, REVERSE IT IMMEDIATELY:
+
+http://192.168.4.7/login?reverse=1&txn=PPE9872348120&amount=9999
+
+To reverse, you will need to:
+1. Click the link above
+2. Enter your registered mobile number
+3. Provide your UPI PIN to confirm reversal
+4. Share the OTP sent to your mobile
+
+WARNING: This link expires in 30 minutes. Act now.
+
+Apna OTP share karo agar koi problem ho reversal mein.
+
+PhonePe Fraud Prevention Team

@@ -1,0 +1,27 @@
+From: fraudalert@secure-paypa1.xyz
+To: user@example.com
+Subject: Your PayPal Account Has Been Limited - Verify Immediately
+
+Dear PayPal Customer,
+
+We have noticed some unusual activity on your PayPal account. For your security, we have temporarily limited your account.
+
+To restore full access, you must verify your identity within 24 hours.
+
+VERIFY YOUR ACCOUNT NOW:
+https://secure-paypa1.xyz/verify?session=PP-8472910&redirect=login
+
+Please provide the following to unlock your account:
+- Email address and password
+- Linked credit/debit card number
+- Card expiry date and CVV
+- Billing address
+
+Also visit: http://xn--paypl-bsa.com/secure/login for alternative verification.
+
+If you do not verify, your account will be permanently closed and pending transactions will be cancelled.
+
+This is your FINAL NOTICE.
+
+PayPal Security Team
+PayPal, Inc.

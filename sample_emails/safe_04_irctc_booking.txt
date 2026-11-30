@@ -1,0 +1,27 @@
+From: booking@irctc.co.in
+To: suresh.patel@example.com
+Subject: E-Ticket Booking Confirmation - PNR 2548612347
+
+Dear Suresh,
+
+Your railway e-ticket booking is confirmed. Please find your booking details below.
+
+PNR Number: 2548612347
+Train: 12951 - Mumbai Rajdhani Express
+Date of Journey: 01 December 2024
+From: NDLS (New Delhi) → CSTM (Mumbai CST)
+Departure: 16:25 | Arrival: 08:15 (+1 day)
+Class: 2A | Coach: A2 | Berth: 23 (Lower)
+
+Passenger Details:
+1. Suresh Patel, Age 34, Male
+
+Total Fare Paid: Rs. 2,350.00
+
+To view/print your ticket or manage booking:
+https://www.irctc.co.in/nget/train-search
+
+Important: Carry a valid government-issued photo ID during travel.
+
+Thank you for choosing IRCTC.
+IRCTC e-Ticketing Service

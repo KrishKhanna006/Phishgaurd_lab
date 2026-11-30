@@ -1,0 +1,29 @@
+From: helpdesk-noreply@netbank-login.cf
+To: student@college.edu
+Subject: ACTION REQUIRED: Your Email Account Will Expire - Verify Now
+
+Dear Student,
+
+This is an urgent notice from the IT Helpdesk.
+
+Your college email account has exceeded 95% storage capacity and will EXPIRE on 30 November 2024 if not verified.
+
+To prevent loss of access to your email and college portal, please verify your credentials IMMEDIATELY:
+
+http://netbank-login.cf/student-portal/verify
+
+You will need to enter:
+- Email address
+- Current password
+- Recovery email
+- Mobile number
+
+IMPORTANT: Failure to verify within 24 hours will result in:
+- Permanent deletion of your email account
+- Loss of access to college ERP system
+- Academic records may be affected
+
+Do not ignore this message. Respond immediately.
+
+IT Department
+College Administration

@@ -1,0 +1,10 @@
+streamlit
+scikit-learn
+pandas
+numpy
+tldextract
+beautifulsoup4
+plotly
+fpdf2
+joblib
+pytest
