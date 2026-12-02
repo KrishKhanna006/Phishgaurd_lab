@@ -25,13 +25,66 @@ def inject_css():
         letter-spacing: -0.02em;
     }
 
-    /* Hide default Streamlit clutter, menu, and Deploy button */
-    #MainMenu {visibility: hidden !important; display: none !important;}
-    footer {visibility: hidden !important; display: none !important;}
-    header {visibility: hidden !important; display: none !important;}
-    .stDeployButton, [data-testid="stDeployButton"], [data-testid="stToolbar"], [data-testid="stHeader"], [data-testid="stHeaderActionElements"] {
+    /* Hide default Streamlit clutter, menu, and Deploy button while keeping sidebar expand/collapse arrow */
+    #MainMenu,
+    [data-testid="stMainMenu"],
+    footer,
+    [data-testid="stFooter"],
+    .stDeployButton,
+    .stAppDeployButton,
+    [data-testid="stDeployButton"],
+    [data-testid="stAppDeployButton"],
+    [data-testid="stToolbarActions"],
+    [data-testid="stHeaderActionElements"],
+    [data-testid="stStatusWidget"],
+    [data-testid="stDecoration"] {
         display: none !important;
         visibility: hidden !important;
+    }
+
+    /* Keep header & toolbar transparent and non-blocking so sidebar reopen arrow (>>) works cleanly */
+    header,
+    [data-testid="stHeader"],
+    [data-testid="stToolbar"] {
+        background: transparent !important;
+        background-color: transparent !important;
+        pointer-events: none !important;
+    }
+
+    button[data-testid="stExpandSidebarButton"],
+    [data-testid="stExpandSidebarButton"],
+    [data-testid="collapsedControl"],
+    [data-testid="stSidebarCollapsedControl"] {
+        visibility: visible !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        pointer-events: auto !important;
+        background-color: #111a2e !important;
+        border: 1px solid rgba(34, 211, 238, 0.5) !important;
+        border-radius: 8px !important;
+        color: #22d3ee !important;
+        padding: 4px 8px !important;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35) !important;
+    }
+    button[data-testid="stExpandSidebarButton"]:hover,
+    [data-testid="stExpandSidebarButton"]:hover,
+    [data-testid="collapsedControl"]:hover {
+        background-color: rgba(34, 211, 238, 0.18) !important;
+        border-color: #22d3ee !important;
+    }
+    [data-testid="stExpandSidebarButton"] svg,
+    [data-testid="stExpandSidebarButton"] span,
+    [data-testid="stSidebarCollapseButton"] svg,
+    [data-testid="stSidebarCollapseButton"] span {
+        color: #22d3ee !important;
+        fill: #22d3ee !important;
+    }
+    [data-testid="stSidebarCollapseButton"],
+    button[data-testid="stSidebarCollapseButton"] {
+        visibility: visible !important;
+        pointer-events: auto !important;
+        color: #22d3ee !important;
     }
 
     /* Sidebar Navigation Enhancement (Enlarged & Professional) */
